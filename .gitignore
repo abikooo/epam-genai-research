@@ -1,0 +1,7 @@
+﻿.env
+03-rag-system/.env
+03-rag-system/.venv/
+03-rag-system/qdrant_storage/
+__pycache__/
+*.pyc
+.DS_Store
