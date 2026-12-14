@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+qdrant_storage/
+eval/embedding_cache.json
+
+eval/embedding_cache.json
+eval/rewrite_cache.json
+.env
+.env.*
+!.env.example

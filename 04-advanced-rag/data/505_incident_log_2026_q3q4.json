@@ -1,0 +1,30 @@
+﻿[
+  {
+    "incident_id": "INC-2026-1014-B",
+    "doc_id": "505",
+    "doc_type": "incident",
+    "department": "operations",
+    "subsystem": "RO",
+    "date": "2026-10-14",
+    "version": "1.0",
+    "status": "active",
+    "severity": "S2",
+    "train": "Train B",
+    "peak_pressure_bar": 69,
+    "summary": "Train B tripped automatically at 69 bar feed pressure on 14 October during elevated intake turbidity, followed by a flush."
+  },
+  {
+    "incident_id": "INC-2026-0922-A",
+    "doc_id": "505",
+    "doc_type": "incident",
+    "department": "operations",
+    "subsystem": "RO",
+    "date": "2026-09-22",
+    "version": "1.0",
+    "status": "active",
+    "severity": "S3",
+    "train": "Train A",
+    "peak_pressure_bar": 64,
+    "summary": "Train A taken offline for routine sensor calibration; no pressure trip."
+  }
+]
