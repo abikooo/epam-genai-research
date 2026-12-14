@@ -98,3 +98,9 @@ experimental methodology, operational conditions, results,
 statistical analysis, context cost comparison and limitations.
 
 Raw evaluation results are available in the eval/ directory.
+
+## Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/073xkhkEDKQ/0.jpg)](https://youtu.be/073xkhkEDKQ)
+
+[Watch the Module 4 Advanced RAG demo on YouTube](https://youtu.be/073xkhkEDKQ)
